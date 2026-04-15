@@ -1,0 +1,52 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Frontend (Node.js)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# Rust
+backend-rust/target/
+backend-rust/Cargo.lock
+backend-rust/**/*.rs.bk
+backend-rust/*.db
+backend-rust/*.db-shm
+backend-rust/*.db-wal
+
+# Python
+backend-python/__pycache__/
+backend-python/**/__pycache__/
+backend-python/.venv/
+backend-python/venv/
+backend-python/*.pyc
+backend-python/.env
+backend-python/.python-version
+backend-python/uv.lock
+
+# データファイル
+*.db
+*.sqlite
+*.sqlite3
+
+# ログファイル
+*.log
+
+# 一時ファイル
+tmp/
+temp/
+*.tmp
+
+# アップロードファイル
+uploads/
+data/input/
+data/output/
